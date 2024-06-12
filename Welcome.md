@@ -1,0 +1,1 @@
+Welcome to the LEL Wiki! Please click one of the blue links on the right to get started!
