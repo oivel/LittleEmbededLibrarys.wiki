@@ -95,4 +95,4 @@ Now paste this into PuTTY to enable everything
 
 All of your files will be viewable in FilesRemote under /mnt/sda1
 
-Now simply change out the file /etc/config/nodogsplash with the usb version found in our repository under usb
+If you want to have your router get all of the website HTML off of the USB drive go to the USB Website page in the Wiki.
