@@ -95,4 +95,4 @@ Now paste this into PuTTY to enable everything
 
 All of your files will be viewable in FilesRemote under /mnt/sda1
 
-If you want to have your router get all of the website HTML off of the USB drive go to the USB Website page in the Wiki.
+If you want to have your router get all of the website HTML off of the USB drive go to the [USB Website](https://github.com/oivel/LittleEmbededLibrarys/wiki/USB-Website) page in the Wiki.
