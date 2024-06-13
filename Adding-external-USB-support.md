@@ -1,4 +1,5 @@
-# This page is for adding USB support for OpenWRT. In this use case we are using it to store the websites HTML data on a usb drive.
+# This page is for adding USB support for OpenWRT. 
+### In this use case we are using it to store the websites HTML data on a usb drive.
 Before starting, please make sure your router has a USB port and has a internet connection
 
 ## Format drive
